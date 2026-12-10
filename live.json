@@ -1,1 +1,1 @@
-{"maj": 1796904632, "matchs": [], "prochain": 1796916600, "nb_alertes": 48}
+{"maj": 1796917372, "matchs": [{"id": "1636433", "cid": "3c293caf5f59afaaa0c7c75137297798", "ligue": "Ligue Conférence", "dom": "Kairat Almaty", "ext": "Universitatea Craiova", "buts": [0, 2], "minute": 12, "statut": "1H", "cote_dom": 3.43, "cote_ext": 2.0, "rouges": 0, "ev": [{"min": "6", "k": "but", "eq": "ext", "j": "Stefan Baiaram"}], "alerte": null, "stats": null, "fav": "ext", "fav_mene": false}], "prochain": 1796924700, "nb_alertes": 48}
